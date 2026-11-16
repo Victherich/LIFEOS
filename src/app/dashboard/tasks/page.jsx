@@ -2294,8 +2294,8 @@ export default function PlanOfTheDay() {
 
 const Page = styled.main`
   min-height: 100vh;
-  padding: 28px;
-  background: #080d1b;
+  // padding-bottom: 25px;
+  // background: #080d1b;
   color: #f8faff;
 
   @media (max-width: 700px) {

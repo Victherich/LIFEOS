@@ -387,7 +387,7 @@ const GlobalStyle = createGlobalStyle`
 
 const AppShell = styled.div`
   width: 100%;
-  max-width: 480px;
+  // max-width: 480px;
   min-height: 100dvh;
   margin: 0 auto;
   position: relative;
@@ -488,7 +488,7 @@ const BottomNav = styled.nav`
   left: 50%;
   transform: translateX(-50%);
   width: 100%;
-  max-width: 480px;
+  // max-width: 480px;
   min-height: 72px;
   padding: 9px 8px calc(9px + env(safe-area-inset-bottom));
   display: grid;
@@ -556,7 +556,7 @@ const LoadingScreen = styled.div`
 
 const navItems = [
   { label: "Home", href: "/dashboard", icon: "⌂" },
-  { label: "Inbox", href: "/dashboard/inbox", icon: "▤🌐" },
+  { label: "Inbox", href: "/dashboard/inbox", icon: "▤" },
    { label: "Projects", href: "/dashboard/projects", icon: "🔳" },
   { label: "Tasks", href: "/dashboard/tasks", icon: "✓" },
   // { label: "Calendar", href: "/dashboard/calendar", icon: "▦" },
