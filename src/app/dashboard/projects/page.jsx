@@ -1749,7 +1749,7 @@ const ProjectMain = styled.div`
 `;
 
 const ProjectTitle = styled.div`
-  font-size: 13px;
+  font-size: 1.2rem;
   font-weight: 900;
   color: #e4eaf6;
   overflow-wrap: anywhere;
@@ -1890,7 +1890,7 @@ const TaskRow = styled.div`
 const TaskText = styled.div`
   flex: 1;
   min-width: 0;
-  font-size: 11px;
+  font-size: 1rem;
   font-weight: 800;
 
   color: ${(p) =>
